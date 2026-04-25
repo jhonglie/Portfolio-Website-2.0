@@ -1,0 +1,368 @@
+:root {
+    --text-color: #050505;
+    --link-color: #04a838;
+    --background-color: #ffffff;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Lexend Deca', sans-serif;
+    background-color: var(--background-color);
+    max-width:1400px;
+    margin:auto;
+    min-width:320px;
+}
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+/*For Navbar*/
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 50px;
+    height: 80px;
+    align-items: center;
+}
+
+.contacts a:hover{
+    color:var(--link-color);
+}
+
+.contacts #email:hover{
+    color:var(--link-color);
+}
+div.title p {
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 400;
+}
+div.contacts a {
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 500;
+}
+a#email {
+     color: var(--background-color);
+     background-color: var(--text-color);
+     padding: 5px 10px;
+     border-radius: 5px;
+}
+
+/*---For Profile---*/
+
+.profile{
+    display:flex;
+    justify-content:space-between;
+    padding: 0 15px;
+    margin: 50px     0px;
+    align-items: center;
+    margin-bottom:100px;
+}
+
+.pfp{
+    display:flex;
+    justify-content:left;
+
+}
+.pfp img{
+border-radius:50%;
+width:350px;
+
+}
+
+.intro{
+     
+    text-align:justify;
+}
+.intro h2{
+    font-size:35px;
+    margin-bottom:5px;
+}
+.intro p {
+    font-size:18px;
+    margin-top:0px;
+}
+
+.links{
+    margin-top:10px;
+    
+
+}
+.links a{
+    display:inline-block;
+    border: 2px solid; 
+    border-color: var(--link-color);
+    border-radius:7px;
+    padding:5px;
+    margin-right:10px;
+    margin-bottom:10px;
+    
+}
+.links a:hover{
+    color:var(--text-color);
+    border-color:var(--text-color);
+}
+
+/* ---Skills--- */
+
+#skills{
+    padding:0 15px;
+    margin-bottom:100px;
+}
+
+#skills h2{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:10px;
+}
+.skillist{
+    margin-top:0px;
+    display:flex;
+    justify-content:center;
+}
+#skills ul {
+    list-style-position: inside;
+    list-style:none;
+}
+
+#skills li{
+    text-align: justify;
+    font-size:18px;
+}
+/* Achievements */
+#achievements{
+    padding:0 15px;
+    margin-bottom:100px;
+}
+
+
+#achievements h2{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:10px;
+}
+.achievementlist{
+    display:flex;
+    justify-content:center;
+}
+#achievements li{
+    font-size:18px;
+    text-align:justify;
+}
+
+/* Projects */
+#projects{
+    padding:0 15px;
+    margin-bottom:100px;
+}
+
+#projects h2 {
+    text-align:center;
+    font-size:35px;
+    margin-bottom:50px;
+}
+
+.prjcpics img {     
+    width:350px;
+    border-radius:8px;
+    transition:.2s;
+}
+.prjcpics{
+    display:flex;
+    justify-content:space-between;
+}
+.prjcpics img:hover{
+   transform: scale(1.2);
+}
+#projects p{
+    text-align:center;
+    font-size:18px;
+    margin-bottom:50px;
+}
+
+
+/* Form */
+
+#contact {
+    padding-left:50px;
+    margin-bottom:100px;
+    padding-right:50px;
+}
+
+#contact h2{
+    font-size:35px;
+    text-align:center;
+}
+#contact .group{
+    display:flex;
+    gap:50px;
+}
+#contact .text{
+    flex:3;
+    margin-top:20px;
+}
+#contact form{
+    flex:3;
+    display:flex;
+    flex-direction:column;
+}
+#contact form input,
+#contact form textarea{
+font-family:Lexend Deca,sans-serif;
+border:2px solid var(--link-color);
+background-color:transparent;
+padding:10px;
+margin-bottom:15px;
+outline:none;
+resize:none;
+border-radius:8px;
+}
+#contact form button{
+font-size:15px;
+font-family:Lexend Deca,sans-serif;
+color:#ffffff;
+background-color:var(--link-color);
+border:none;
+height:50px;
+cursor:pointer;
+transition:.1s;
+border-radius:8px;
+}
+#contact form button:hover{
+filter: brightness(.9);
+}
+
+
+/*---Navbar Mobile---*/
+@media (max-width: 600px) {
+    nav{
+        padding: 0 25px;
+    }
+    div.contacts a span {
+        display: none;
+    }
+    div.contacts a {
+        font-size: 20px;
+    }
+
+    a#email {
+        color: var(--text-color);
+        background-color: transparent;
+        padding: 0;  
+    }
+    form{
+    display:flex;
+    
+}
+/* Profile Mobile */
+    .profile{
+     
+     flex-direction:column;
+     padding: 0,25px;
+
+    }
+    .intro h2 {
+        font-size:19px;
+    }
+
+/* Skills Mobile */
+#skills{
+    padding:0,25px;
+}
+    #skills h2{
+        font-size:19px;
+        text-align:left;
+    }
+    
+/* Achievements Mobile */
+#achievements{
+    padding:0,25px; 
+}
+    #achievements h2{
+        font-size:19px;
+        text-align:left;
+    }
+
+/* Projects Mobile */
+.prjcpics img{
+    width:300px;
+}
+    #projects h2{
+        font-size:19px;
+        text-align:left;
+    }
+    /* Form */
+#contact {
+    padding-left:25px;
+    padding-right:25px;
+}
+#contact .text{
+    font-size:15px;
+}
+}
+
+
+
+
+
+ /* Profile */
+@media (max-width: 827px){
+    
+    .pfp img{
+        width:220px;
+    }
+
+/* Projects */
+.prjcpics {
+    flex-direction:column;
+    gap:30px;
+    align-items:center;
+
+}
+
+/* Form */
+#contact .group{
+    flex-direction:column;
+}
+
+}
+
+@media (max-width: 739px){
+    
+    .intro p{
+        font-size: 15px;
+    }
+    
+    .links a{
+        font-size:15px;
+    }
+/* Skills */
+
+    #skills li{
+        font-size:15px;
+    }
+    /* Achievements */
+#achievements li{
+    font-size:15px;
+}
+
+#projects p{
+    font-size:15px;
+}
+
+}
+
+@media (max-width: 320px){
+    
+    .links a{
+        font-size:11px;
+    }
+    
+}
+ 
